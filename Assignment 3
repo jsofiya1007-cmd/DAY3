@@ -1,0 +1,95 @@
+1.Use if-else to find the greatest of 3 numbers ( a=10,b=23,c=5) 
+
+java
+public class GreatestNumber {
+    public static void main(String[] args) {
+        int a = 10, b = 23, c = 5;
+
+        if(a >= b && a >= c) {
+            System.out.println("Greatest number is: " + a);
+        } else if(b >= a && b >= c) {
+            System.out.println("Greatest number is: " + b);
+        } else {
+            System.out.println("Greatest number is: " + c);
+        }
+    }
+}
+
+2.Implement a Calculator using Switch statement
+
+java
+public class Calculator {
+    public static void main(String[] args) {
+        int num1 = 10;
+        int num2 = 5;
+        char operator = '+';
+        int result;
+
+        switch (operator) {
+            case '+':
+                result = num1 + num2;
+                System.out.println("Addition: " + result);
+                break;
+            case '-':
+                result = num1 - num2;
+                System.out.println("Subtraction: " + result);
+                break;
+            case '*':
+                result = num1 * num2;
+                System.out.println("Multiplication: " + result);
+                break;
+            case '/':
+                if (num2 != 0) {
+                    result = num1 / num2;
+                    System.out.println("Division: " + result);
+                } else {
+                    System.out.println("Cannot divide by zero.");
+                }
+                break;
+            default:
+                System.out.println("Invalid operator.");
+        }
+    }
+}
+
+3.Print only even numbers between 1 to 20 using for loop
+
+java
+public class EvenNumbers {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 20; i++) {
+            if (i % 2 == 0) {
+                System.out.println(i);
+            }
+        }
+    }
+}
+
+4.Print multiplication table of 10 using while loop
+
+java
+public class TableOfTen {
+    public static void main(String[] args) {
+        int i = 1;
+        while (i <= 10) {
+            System.out.println("10 x " + i + " = " + (10 * i));
+            i++;
+        }
+    }
+}
+
+
+5. Print only odd numbers using continue statement in a loop.
+
+java
+public class OddNumbers {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 20; i++) {
+            if (i % 2 == 0) {
+                continue;
+            }
+            System.out.println(i);
+        }
+    }
+}
+
